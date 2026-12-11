@@ -2,11 +2,11 @@
 
 ### Identitas Diri
 
-- **Nama Lengkap:** (isi nama kamu)
-- **NIM:** (Isi NIM kamu)
-- **Kelas:** (Isi kelas kamu)
-- **Nama Kelompok:** (Isi nama kelompok kamu)
-- **Hobi:** (Isi hobi kamu)
+- **Nama Lengkap:** Affan Abinaya Saputra
+- **NIM:** 123260032
+- **Kelas:** IF-A
+- **Nama Kelompok:** Endeavour
+- **Hobi:** Olahraga
 
 ---
 
