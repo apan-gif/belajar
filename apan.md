@@ -1,4 +1,4 @@
-# Profil Anggota Kelompok
+# Profil Anggota Kelompok Endeavour
 
 ### Identitas Diri
 
